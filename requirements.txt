@@ -1,0 +1,28 @@
+# torch packages
+--extra-index-url https://data.pyg.org/whl/torch-2.8.0+cpu.html
+
+# Latest compatible versions
+numpy
+scipy
+matplotlib
+sympy
+pandas
+ipykernel
+tqdm
+
+# torch
+torch~=2.8
+torch_geometric
+
+# jax
+jax>=0.9,<0.10
+jaxlib>=0.9,<0.10
+applejax
+
+# Atomistic simulation
+ase
+mp_api
+pymatgen
+# potentials
+matgl[jax]>=3.0
+deepmd-kit[jax,lmp]
